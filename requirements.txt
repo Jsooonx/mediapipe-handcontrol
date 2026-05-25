@@ -1,0 +1,4 @@
+mediapipe==0.10.14
+pycaw
+screen-brightness-control
+pyautogui
